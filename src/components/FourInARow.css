@@ -1,0 +1,16 @@
+@keyframes dropDisc {
+    0% {
+        transform: translateY(var(--drop-distance, -200px));
+    }
+    75% {
+        transform: translateY(4px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.disc-falling {
+    --drop-distance: -200px;
+    animation: dropDisc 1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
